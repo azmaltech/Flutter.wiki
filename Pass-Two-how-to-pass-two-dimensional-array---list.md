@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
 
 void main() {
+
   runApp(MyApp());
+
 }
 
 class MyApp extends StatelessWidget {
+
   final List<List<String>> gridData = [
     ['Item 1', 'Item 2', 'Item 3'],
     ['Item 4', 'Item 5', 'Item 6'],
@@ -13,6 +16,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+
     return MaterialApp(
       title: 'ListView in GridView Example',
       home: Scaffold(
